@@ -1,0 +1,7 @@
+# 忽略本地临时文件与敏感密钥，大附件走 Releases 不进 Git 树
+*.pem
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.tmp
