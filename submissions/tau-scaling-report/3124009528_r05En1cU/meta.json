@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "assignmentId": "tau-scaling-report",
+  "assignmentTitle": "tau-scaling · 课程报告（PDF）",
+  "studentId": "3124009528",
+  "studentName": "罗深源",
+  "githubId": 240474405,
+  "githubLogin": "r05En1cU",
+  "submittedAt": "2026-12-30T05:05:18.618Z",
+  "deadline": null,
+  "isLate": false,
+  "note": "26GRAPHTHEORY测试",
+  "files": [
+    {
+      "assetId": 969537782,
+      "assetName": "tau-scaling-report__u240474405__1798607116_6a908e2c.pdf",
+      "originalName": "Loop Transformers.pdf",
+      "size": 358564,
+      "sha256": "013f6e066972f8837d18584c8864f13e82cd1f035c20a5d9142b9f26bbad717b",
+      "downloadUrl": "https://github.com/r05En1cU/course-submissions/releases/download/assets-tau-scaling-report/tau-scaling-report__u240474405__1798607116_6a908e2c.pdf"
+    }
+  ]
+}
