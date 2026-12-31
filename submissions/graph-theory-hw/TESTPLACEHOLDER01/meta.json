@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "authMode": "direct",
+  "revision": 1,
+  "assignmentId": "graph-theory-hw",
+  "assignmentTitle": "图论 · 作业扫描档（PDF）",
+  "studentId": "TESTPLACEHOLDER01",
+  "studentName": "测试占位",
+  "githubId": null,
+  "githubLogin": null,
+  "submittedAt": "2026-12-31T02:35:10.486Z",
+  "deadline": "2027-01-15T23:59:59+08:00",
+  "isLate": false,
+  "note": "【平台测试】占位文件，请忽略；两分卷验证排序与自定义编号。",
+  "files": [
+    {
+      "assetId": 975479510,
+      "assetName": "graph-theory-hw__sTESTPLACEHOLDER01__1798684486_ccee6a52.pdf",
+      "renamedName": "测试占位-TESTPLACEHOLDER01-图论作业-01.pdf",
+      "partLabel": "01",
+      "originalName": "Graph Theory Book.pdf.pdf",
+      "size": 4771823,
+      "sha256": "c788f131e4644e55f137a8ed2c4e551e566432318a647d0f06fa21bc721d419f",
+      "downloadUrl": "https://github.com/r05En1cU/course-submissions/releases/download/assets-graph-theory-hw/graph-theory-hw__sTESTPLACEHOLDER01__1798684486_ccee6a52.pdf"
+    },
+    {
+      "assetId": 975479949,
+      "assetName": "graph-theory-hw__sTESTPLACEHOLDER01__1798684492_6b64c4fe.pdf",
+      "renamedName": "测试占位-TESTPLACEHOLDER01-图论作业-02.pdf",
+      "partLabel": "02",
+      "originalName": "Graph Theory.pdf.pdf",
+      "size": 29271676,
+      "sha256": "3d702f10bf142b22a9ede9b3530234e0181fcc6a8fc554d8ef3bf089eed51aac",
+      "downloadUrl": "https://github.com/r05En1cU/course-submissions/releases/download/assets-graph-theory-hw/graph-theory-hw__sTESTPLACEHOLDER01__1798684492_6b64c4fe.pdf"
+    }
+  ]
+}
