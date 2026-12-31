@@ -1,27 +1,27 @@
 {
   "schemaVersion": 2,
   "authMode": "direct",
-  "revision": 1,
+  "revision": 2,
   "assignmentId": "tau-scaling-report",
   "assignmentTitle": "tau-scaling · 课程报告（PDF）",
   "studentId": "TESTPLACEHOLDER01",
   "studentName": "测试占位",
   "githubId": null,
   "githubLogin": null,
-  "submittedAt": "2026-12-31T02:33:13.898Z",
+  "submittedAt": "2026-12-31T02:34:07.383Z",
   "deadline": "2027-01-15T23:59:59+08:00",
   "isLate": false,
-  "note": "【平台测试】占位文件，请忽略；第1次上传，后续重传验证覆盖与历史版本。",
+  "note": "【平台测试】占位文件，请忽略；第2次上传（v2），验证覆盖更新与历史版本保留。",
   "files": [
     {
-      "assetId": 975473220,
-      "assetName": "tau-scaling-report__sTESTPLACEHOLDER01__1798684392_84104c36.pdf",
+      "assetId": 975476464,
+      "assetName": "tau-scaling-report__sTESTPLACEHOLDER01__1798684443_e7b95d4e.pdf",
       "renamedName": "测试占位-TESTPLACEHOLDER01-tau定律报告.pdf",
       "partLabel": "",
-      "originalName": "202605.00224v1.pdf",
-      "size": 545906,
-      "sha256": "6d5d4c346db56ca3b85664f0438108e9553c7fe63086de9f1dbcd5af7921d206",
-      "downloadUrl": "https://github.com/r05En1cU/course-submissions/releases/download/assets-tau-scaling-report/tau-scaling-report__sTESTPLACEHOLDER01__1798684392_84104c36.pdf"
+      "originalName": "202605.00224v2.pdf",
+      "size": 1132843,
+      "sha256": "baf2b68c7f152875faae6c70fc989b8ae4bd5e3759c936ab56340d09b7f03d43",
+      "downloadUrl": "https://github.com/r05En1cU/course-submissions/releases/download/assets-tau-scaling-report/tau-scaling-report__sTESTPLACEHOLDER01__1798684443_e7b95d4e.pdf"
     }
   ]
 }
