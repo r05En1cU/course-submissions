@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "assignmentId": "graph-theory-hw",
+  "assignmentTitle": "图论 · 作业扫描档（PDF）",
+  "studentId": "3124009528",
+  "studentName": "罗深源",
+  "githubId": 240474405,
+  "githubLogin": "r05En1cU",
+  "submittedAt": "2026-12-30T05:00:04.463Z",
+  "deadline": null,
+  "isLate": false,
+  "note": "26GRAPHTHEORY测试",
+  "files": [
+    {
+      "assetId": 969517207,
+      "assetName": "graph-theory-hw__u240474405__1798606791_173af246.pdf",
+      "originalName": "2612.41131v1.pdf",
+      "size": 3012682,
+      "sha256": "1a52659ba7c875d9a4c8805c2129e1022a938be170a51e9810656d87ea5a60f1",
+      "downloadUrl": "https://github.com/r05En1cU/course-submissions/releases/download/assets-graph-theory-hw/graph-theory-hw__u240474405__1798606791_173af246.pdf"
+    },
+    {
+      "assetId": 969517806,
+      "assetName": "graph-theory-hw__u240474405__1798606801_2ae82b3c.pdf",
+      "originalName": "专项判断.pdf",
+      "size": 2797770,
+      "sha256": "a3a851b3bcae5ae72274d0d0f1241e32af678c0f7150a3349c36da71bddfc179",
+      "downloadUrl": "https://github.com/r05En1cU/course-submissions/releases/download/assets-graph-theory-hw/graph-theory-hw__u240474405__1798606801_2ae82b3c.pdf"
+    }
+  ]
+}
