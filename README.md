@@ -6,13 +6,14 @@
 
 ```text
 submissions/
-  graph-theory-report/
+  tau-scaling-report/
     <学号>_<GitHub用户名>/
       meta.json      # 结构化元数据（姓名、学号、提交版本、时间、文件 SHA-256、下载链接）
       README.md      # 可读摘要与私有仓库 Release 附件下载链接
   graph-theory-hw/
-  tau-scaling-report/
-  tau-scaling-hw/
+    <学号>_<GitHub用户名>/
+      meta.json
+      README.md
 ```
 
 ## 大文件存储说明

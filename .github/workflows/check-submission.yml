@@ -64,19 +64,22 @@ jobs:
                   errors.push(`\`${metaPath}\` 不是合法 JSON`);
                 }
                 if (meta) {
-                  for (const key of ["assignmentId", "studentId", "studentName", "githubId", "githubLogin", "submittedAt"]) {
+                  for (const key of ["assignmentId", "studentId", "studentName", "submittedAt"]) {
                     if (!meta[key]) errors.push(`\`meta.json\` 缺少字段：\`${key}\``);
                   }
                   if (!Array.isArray(meta.files) || meta.files.length === 0) {
                     errors.push("`meta.json` 中 `files` 为空。");
                   } else {
                     const list = meta.files
-                      .map((f) => `- ${f.originalName} (${(f.size / (1024 * 1024)).toFixed(2)} MB)`)
+                      .map((f) => `- ${f.renamedName || f.originalName} (${(f.size / (1024 * 1024)).toFixed(2)} MB)`)
                       .join("\n");
+                    const who = meta.githubLogin
+                      ? `@${meta.githubLogin} (\`${meta.githubId}\`)`
+                      : "直交（免登录）";
                     summary = [
                       `- 作业：\`${meta.assignmentId}\``,
                       `- 学号 / 姓名：\`${meta.studentId}\` ${meta.studentName}`,
-                      `- GitHub：@${meta.githubLogin} (\`${meta.githubId}\`)`,
+                      `- 提交方式：${who}`,
                       `- 状态：${meta.isLate ? "逾期提交" : "按时提交"}`,
                       "",
                       "文件：",
